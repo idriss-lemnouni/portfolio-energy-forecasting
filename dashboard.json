@@ -1,0 +1,13 @@
+{
+  "title": "German solar generation forecasts",
+  "subtitle": "Explore 2019 daily observed and forecast solar energy.",
+  "input": "daily.csv",
+  "x": "utc_timestamp",
+  "values": {
+    "observed": "Observed (MWh)",
+    "forecast": "Selected forecast (MWh)",
+    "Climatology": "Climatology (MWh)",
+    "Boosted lags": "Boosted lags (MWh)"
+  },
+  "temporal": true
+}

@@ -1,0 +1,19 @@
+{
+  "selected": "Yesterday",
+  "train_hours": 25361,
+  "calibration_hours": 8760,
+  "test_hours": 8760,
+  "mae_mw": {
+    "Yesterday": 1136.6227168949772,
+    "Climatology": 1421.9796803652969,
+    "Boosted lags": 1147.413478483123
+  },
+  "p90_radius_mw": {
+    "Daylight profile": 5030.0,
+    "Low-sun profile": 0.0
+  },
+  "coverage": {
+    "Daylight profile": 0.877431906614786,
+    "Low-sun profile": 0.9276729559748428
+  }
+}
